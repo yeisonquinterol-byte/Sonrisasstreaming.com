@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    line-height: 1.6;
+}
+header {
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}   
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #090909;
+}
+.nav-links {
+    
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+
+}
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+  
+}
+#hero {
+   padding: 10rem 2rem;
+   min-width: 100vh;
+   background: fixed    url('img/inicio.jpeg');
+   background-size: cover;
+   background-position: center;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   text-align: center;    
+   color: #fafafa; 
+   padding: 10rem 2rem; 
+}  
+   
+
+
+
+#hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    
+}
+.cta-button{
+    
+    background-color: #ed1010;
+    color: #fff;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 2rem;
+}
+.cta-button:hover {
+    background-color: #e49797;
+
+}
+
+#aplicaciones {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+#aplicaciones h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.aplicaciones-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+    gap: 2rem;
+}
+.aplicacion-card {
+    background-color: #f4f1f1;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.aplicacion-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.aplicacion-card h3 {
+    padding: 1rem;
+    color: #130202;
+}
+.Precio {
+    padding: 0 1rem;
+    font-weight: bold;
+    color: #130202;
+}
+.Descripcion {
+    padding: .5rem 1rem;
+    color: #0d0d0d;
+
+}
+.aplicacion-card button {
+    margin: 1rem;
+    padding: .5rem 1rem;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.aplicacion-card button:hover {
+    background-color: #0c0c0c;
+}
+
+
+#contacto h2 {
+    padding:   10rem 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+input, textarea {
+    padding: .8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+}
+textarea {
+    resize: vertical;
+    min-height: 150px;
+
+}
+form button {
+    padding: 1rem;
+    background-color: #ff6b6b;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+form button:hover {
+    background-color: #f82335;
+
+}
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+
+}
+@media screen and (max-width: 430px) {
+    nav {
+        flex-direction: column;
+        padding: 1rem;
+        
+    }
+    .nav-links {
+        flex-direction: column;
+        text-align: center ;
+        margin-top: 1rem;
+        gap: 1rem;
+    }
+    
+}
